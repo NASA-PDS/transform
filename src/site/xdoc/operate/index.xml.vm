@@ -373,7 +373,7 @@ Supported Tables:
     
         </source>
         
-        <p>The following command demonstrates transforming the table associated with the data file <i>PDS4_TABLE_DELIMTED.csv</i>:
+        <p>The following command demonstrates transforming the table associated with the data file <i>PDS4_TABLE_DELIMITED.csv</i>:
         </p>
         
         <source>
